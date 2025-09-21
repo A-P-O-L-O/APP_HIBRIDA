@@ -1,0 +1,7 @@
+{
+  "name": "ionicgaleria",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
